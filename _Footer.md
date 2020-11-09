@@ -4,6 +4,7 @@
 1. [关于Js debounce 函数小结](js-debounce)
 1. [js-debounce&throttle对比](js-debounce&throttle对比)
 1. [监听localStorage的数据变化](js-localStorage)
+1. [处理货币千分位问题](js-thousands)
 ***
 
 ## * **vue知识梳理**
