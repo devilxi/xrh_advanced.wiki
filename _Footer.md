@@ -8,6 +8,7 @@
 1. [Array相关的操作](js-array)
 1. [js实现copy功能](js-copy)
 1. [js实现一个简易的toast提示](js-toast)
+1. [h5模拟监听键盘弹起](js-keyboard)
 ***
 
 ## * **vue知识梳理**
