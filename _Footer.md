@@ -11,6 +11,7 @@
 1. [h5模拟监听键盘弹起](js-keyboard)
 1. [事件代理与委托](js-proxy)
 1. [call和apply的使用](js-call&apply)
+1. [this指向问题](js-this)
 ***
 
 ## * **vue知识梳理**
