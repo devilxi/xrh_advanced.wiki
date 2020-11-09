@@ -13,6 +13,7 @@
 > 　　如果用手指一直按住一个弹簧，它将不会弹起直到你松手为止。也就是说当调用动作n毫秒后，才会执行该动作，若在这n毫秒内又调用此动作则将重新计算执行时间。
 >   2. 实现<br/>
 > 正常情况下实现监听input事件!
+![](https://raw.githubusercontent.com/wiki/devilxi/xrh_advanced/images/debounce1.gif)
 > >     window.onload = function (){
 > >         let inputDom = document.getElementById('input-dom');
 > >         inputDom.addEventListener('input',function (e){
