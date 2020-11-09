@@ -7,6 +7,7 @@
 1. [处理货币千分位问题](js-thousands)
 1. [Array相关的操作](js-array)
 1. [js实现copy功能](js-copy)
+1. [js实现一个简易的toast提示](js-toast)
 ***
 
 ## * **vue知识梳理**
