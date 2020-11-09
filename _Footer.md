@@ -1,4 +1,4 @@
-# **致力于成为一名优秀的前端工程师**
+# **前端随笔-致力于成为一名优秀的前端工程师**
 ## * **JavaScript常用知识**
 1. [Javascript中常用的时间小结](js-time)
 1. [关于Js debounce 函数小结](js-debounce)
