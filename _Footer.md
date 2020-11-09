@@ -6,6 +6,7 @@
 1. [监听localStorage的数据变化](js-localStorage)
 1. [处理货币千分位问题](js-thousands)
 1. [Array相关的操作](js-array)
+1. [js实现copy功能](js-copy)
 ***
 
 ## * **vue知识梳理**
