@@ -7,6 +7,9 @@
 1. [处理货币千分位问题](js-thousands)
 1. [Array相关的操作](js-array)
 1. [js实现copy功能](js-copy)
+1. [js实现一个简易的toast提示](js-toast)
+1. [h5模拟监听键盘弹起](js-keyboard)
+1. [事件代理与委托](js-proxy)
 ***
 
 ## * **vue知识梳理**
@@ -15,6 +18,7 @@
 
 ***
 ## * **h5常用知识**
-
+1. [内外边距知识整理](h5-padding)
 ***
 ## * **css动画**
+1. [红包雨核心代码的实现](css-redRain)
