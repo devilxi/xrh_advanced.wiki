@@ -12,14 +12,14 @@
 >         if(toastDivBox) return ;
 >         //2、对时间进行处理
 >         duration=isNaN(duration)?3000:duration;
->         //创建一个DOM节点
+>         //3、创建一个DOM节点
 >         let toastDOM = document.createElement('div');
 >         toastDOM.innerHTML = msg;
 >         toastDOM.style.cssText="";
 >         toastDOM.className = 'toast';
 >         toastDOM.id = 'toast-div';
 >         document.body.appendChild(toastDOM);
->         //设置延迟销毁DOM节点
+>         //4、设置延迟销毁DOM节点
 >         setTimeout(function() {
 >             let toastDivBox = document.getElementById('toast-div');
 >             if(toastDivBox) toastDivBox.remove();
