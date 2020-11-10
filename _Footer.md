@@ -12,6 +12,7 @@
 1. [事件代理与委托](js-proxy)
 1. [call和apply的使用](js-call&apply)
 1. [this指向问题](js-this)
+1. [js中的正则表达式](js-regular)
 ***
 
 ## * **vue知识梳理**
