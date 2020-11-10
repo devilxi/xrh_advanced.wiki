@@ -10,15 +10,20 @@
 1. [js实现一个简易的toast提示](js-toast)
 1. [h5模拟监听键盘弹起](js-keyboard)
 1. [事件代理与委托](js-proxy)
+1. [call和apply的使用](js-call&apply)
+1. [this指向问题](js-this)
+1. [js中的正则表达式](js-regular)
 ***
 
 ## * **vue知识梳理**
 1. [vue的生命周期](js-copy)
-
+1. [vue中vuex的使用](vue-vuex)
 
 ***
 ## * **h5常用知识**
 1. [内外边距知识整理](h5-padding)
+1. [盒模型知识整理](h5-boxing)
 ***
 ## * **css动画**
 1. [红包雨核心代码的实现](css-redRain)
+1. [filter的使用](css-filter)
