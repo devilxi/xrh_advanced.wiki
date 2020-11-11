@@ -18,7 +18,7 @@
 ## * **vue知识梳理**
 1. [vue的生命周期](js-copy)
 1. [vue中vuex的使用](vue-vuex)
-
+1. [vue中mixins的使用](vue-mixins)
 ***
 ## * **h5常用知识**
 1. [内外边距知识整理](h5-padding)
