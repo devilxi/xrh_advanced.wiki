@@ -16,6 +16,7 @@
 ***
 
 ## * **vue知识梳理**
+1. [vue源码分析](vue-analysis)
 1. [vue的生命周期](js-copy)
 1. [vue中vuex的使用](vue-vuex)
 1. [vue中mixins的使用](vue-mixins)
